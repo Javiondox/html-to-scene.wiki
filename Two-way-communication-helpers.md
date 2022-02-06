@@ -5,7 +5,7 @@ Makes syncing an external HTML file and FoundryVTT somewhat easier.
 This essentially uses two global unused objects: **FoundryVTTAccess** and **HTMLAccess** that you can access at any time from the browser's console, macros and the iframe code.
 
 * **HTMLAccess is intended for use within Foundry**, enabling direct modification of the iFrame (using <iframe>.contentWindow.document) as if you were writing on it.
-* Similarly, **FoundryVTTAccess**(called as "FoundryVTT" on the HTML)** is intended to be used in an HTML file**, enabling you to use mostly the full Foundry API, the 'game' variable and some helpers from the HTML file. (It gives a custom interface to the Foundry API without actually changing it. You could use window.parent instead.)
+* Similarly, **FoundryVTTAccess**(called as "FoundryVTT" on the HTML) **is intended to be used in an HTML file**, enabling you to use mostly the full Foundry API, the 'game' variable and some helpers from the HTML file. (It gives a custom interface to the Foundry API without actually changing it. You could use window.parent instead.)
 
 **Note:** FoundryVTTAccess doesn't interface with everything, and neither tries to. It only interfaces things that aren't canvas related (because that will be replaced).
 
