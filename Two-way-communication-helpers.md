@@ -1,3 +1,5 @@
+# What is it?
+
 Makes syncing an external HTML file and FoundryVTT somewhat easier.
 
 This essentially uses two global unused objects: **FoundryVTTAccess** and **HTMLAccess** that you can access at any time from the browser's console, macros and the iframe code.
@@ -7,11 +9,17 @@ This essentially uses two global unused objects: **FoundryVTTAccess** and **HTML
 
 **Note:** FoundryVTTAccess doesn't interface with everything, and neither tries to. It only interfaces things that aren't canvas related (because that will be replaced).
 
+## Why?
+
 The main idea behind this is to lower the barrier to entry to do this type of thing, as you could theoretically do it from the get Go. Mostly because writing (or copy pasting) `let iframe = getElementById('html-to-scene').contentWindow.document` per macro can get stale pretty fast. Meanwhile, on the HTML, you would write `FoundryVTT` instead of `window.parent`. It has a little more of setup, but you will have (what is essentially) a hook that you can use to make stuff. 
+
+## Any examples?
 
 [See the example](https://github.com/Javiondox/html-to-scene/blob/main/foundryvttaccess.html)
 
-### Sections of the API NOT included* in the FoundryVTTAccess object: 
+# Technical stuff
+
+## Sections of the API NOT included* in the FoundryVTTAccess object: 
 * Fog Exploration
 * Scene
 * Embedded Document
