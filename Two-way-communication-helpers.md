@@ -26,6 +26,7 @@ The main idea behind this is to lower the barrier to entry to do this type of th
 * Types
 * The Game Canvas.
 (Mostly things that affect the canvas)
+
 *(If you need any of these, drop an issue with an example of use, and it will be added)
 
 ## Other FoundryVTTAccess objects included:
