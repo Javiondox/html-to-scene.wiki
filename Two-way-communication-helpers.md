@@ -34,8 +34,10 @@ The main idea behind this is to lower the barrier to entry to do this type of th
 
 ## HTML To Scene helpers:
 * updateRate (value in sync with your update selection)
+* [1.2.5+] iFrameReady (calls Hook htmlToSceneIFrameReady) 
+* [1.2.5+] iFrameUpdated (calls Hook htmlToSceneIFrameUpdated)
 
-### Minimal hook
+### Minimal iframe hook
 
 ```js
 let F;
