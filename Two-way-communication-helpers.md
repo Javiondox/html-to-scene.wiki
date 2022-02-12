@@ -35,6 +35,7 @@ As a consequence, it has a little more of setup than normal, but you will have (
 
 ## Other FoundryVTTAccess objects included:
 * game (Primary object variable for automation)
+* CONFIG
 
 ## HTML To Scene helpers:
 * updateRate (value in sync with your update selection)
