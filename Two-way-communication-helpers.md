@@ -42,7 +42,7 @@ As a consequence, it has a little more of setup than normal, but you will have (
 * [1.2.5+] iFrameReady (calls Hook htmlToSceneIFrameReady) in FoundryVTT.
 * [1.2.5+] iFrameUpdated (calls Hook htmlToSceneIFrameUpdated) in FoundryVTT.
 
-### Minimal iframe hook
+### Minimal iframe hook (without hooks)
 
 ```js
 let F;
